@@ -1,0 +1,280 @@
+
+.companies-page {
+  min-height: 100vh;
+  background: #f8f7ff;
+  padding: 22px 6%;
+  font-family: Arial, sans-serif;
+  color: #30234c;
+}
+
+.companies-navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.companies-navbar h2 {
+  color: #6842c2;
+  cursor: pointer;
+}
+
+.companies-navbar button {
+  background: white;
+  color: #6842c2;
+  border: 1px solid #6842c2;
+  padding: 10px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.companies-hero {
+  text-align: center;
+  padding: 55px 10px 35px;
+}
+
+.companies-hero h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.companies-hero p {
+  color: #777;
+}
+
+.companies-hero input {
+  width: min(600px, 90%);
+  padding: 15px;
+  margin-top: 22px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.companies-hero input:focus {
+  border-color: #6842c2;
+}
+
+.companies-actions {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  gap: 12px;
+}
+
+.admin-add-btn,
+.request-company-btn {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background: #6842c2;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.companies-list h2 {
+  margin-bottom: 25px;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 23px;
+}
+
+.company-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  border: 1px solid #eee;
+  box-shadow: 0 5px 20px #00000008;
+  transition: 0.3s;
+}
+
+.company-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px #6842c21a;
+}
+
+.company-logo {
+  width: 65px;
+  height: 65px;
+  border-radius: 13px;
+  background: #f0ebff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  margin-bottom: 18px;
+}
+
+.company-card h3 {
+  margin: 0 0 10px;
+}
+
+.company-card p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.company-card .company-category {
+  color: #6842c2;
+  font-weight: bold;
+}
+
+.company-description {
+  min-height: 45px;
+}
+
+.company-job-count {
+  font-weight: bold;
+  color: #444 !important;
+}
+
+.view-company-btn,
+.company-apply-btn {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.view-company-btn {
+  background: white;
+  color: #6842c2;
+  border: 1px solid #6842c2;
+}
+
+.company-apply-btn {
+  background: #6842c2;
+  color: white;
+  border: none;
+}
+
+.company-form {
+  max-width: 600px;
+  margin: 25px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 5px 20px #00000010;
+}
+
+.company-form h2 {
+  margin-top: 0;
+}
+
+.company-form input,
+.company-form textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin: 12px 0;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+}
+
+.company-form textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+.company-form button {
+  padding: 12px 16px;
+  margin: 8px 8px 0 0;
+  border: none;
+  border-radius: 8px;
+  background: #6842c2;
+  color: white;
+  cursor: pointer;
+}
+
+.company-form button[type="button"] {
+  background: #777;
+}
+
+.no-companies {
+  text-align: center;
+  padding: 35px;
+  color: #777;
+}
+
+.company-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: #0008;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  z-index: 1000;
+}
+
+.company-modal {
+  background: white;
+  width: 100%;
+  max-width: 600px;
+  max-height: 85vh;
+  overflow-y: auto;
+  padding: 30px;
+  border-radius: 15px;
+  position: relative;
+}
+
+.modal-close {
+  position: absolute;
+  right: 18px;
+  top: 12px;
+  border: none;
+  background: none;
+  font-size: 30px;
+  cursor: pointer;
+  color: #6842c2;
+}
+
+.company-job-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-top: 10px;
+  background: #f8f7ff;
+  border-radius: 8px;
+}
+
+.company-job-item button {
+  border: none;
+  background: #6842c2;
+  color: white;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .companies-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .companies-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .companies-hero h1 {
+    font-size: 27px;
+  }
+
+  .company-modal {
+    padding: 22px;
+  }
+}
